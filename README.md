@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m a frontend developer focused on building highly visual, design-led web interfaces. I bridge the gap between creative design literacy and clean, rigorous code—translating Figma concepts into production-ready web experiences. Instead of relying on standard templates, I treat the browser as an interactive canvas, building with fluid typography, intentional spacing, and complex motion using tools like React, Tailwind, and WebGL.  My approach is straightforward: I work deliberately to make sure every interaction feels purposeful, but quickly enough to ship live products. I prioritize absolute clarity over unnecessary complexity and maintain a disciplined commitment to keeping interfaces beautifully simple. 
+I am a frontend developer who treats the browser like an interactive canvas to turn Figma designs into smooth, responsive web experiences. I bridge the gap between clean engineering and creative layout design, specializing in animations, spatial UI, and immersive 3D graphics. Driven by the quiet details, I maintain a disciplined commitment to keeping layouts premium, intentional, and beautifully simple.
 
 
 ## 🌐 Socials:
@@ -28,19 +28,4 @@ I’m a frontend developer focused on building highly visual, design-led web int
   [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/https://www.paypal.me/PurvaThorat) 
 
   
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
-
-<!--
-**purvathorat38-web/purvathorat38-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
