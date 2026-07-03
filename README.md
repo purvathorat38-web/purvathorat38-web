@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a frontend developer who treats the browser like an interactive canvas to turn Figma designs into smooth, responsive web experiences. I bridge the gap between clean engineering and creative layout design, specializing in animations, spatial UI, and immersive 3D graphics. Driven by the quiet details, I maintain a disciplined commitment to keeping layouts premium, intentional, and beautifully simple.
+I am a Developer who treats the browser like an interactive canvas to turn Figma designs into smooth, responsive web experiences. I bridge the gap between clean engineering and creative layout design, specializing in animations, spatial UI, and immersive 3D graphics. Driven by the quiet details, I maintain a disciplined commitment to keeping layouts premium, intentional, and beautifully simple.
 
 
 ## 🌐 Socials:
